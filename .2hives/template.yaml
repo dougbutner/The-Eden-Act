@@ -1,0 +1,14 @@
+slug: legal-firm
+name: Legal firm
+description: "Solo or small-firm legal practice — intake, matter management, drafting, research, billing, compliance."
+category: professional-services
+recommended_agents:
+  - intake
+  - matter-management
+  - drafting
+  - research
+  - billing
+  - compliance
+icon: scale-balance
+order: 30
+jurisdiction_note: "Defaults to AU practice. Rewrite agent READMEs for your jurisdiction."
